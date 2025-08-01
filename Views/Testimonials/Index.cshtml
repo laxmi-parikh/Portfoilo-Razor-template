@@ -1,0 +1,25 @@
+﻿@model IEnumerable<Testimonial>
+@{
+    ViewData["Title"] = "Testimonials";
+}
+
+<h2>What Clients & Collaborators Say</h2>
+
+<div class="row">
+    @foreach (var testimonial in Model)
+    {
+        <div class="col-md-6 mb-4">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <blockquote class="blockquote mb-0">
+                        <p>@testimonial.Text</p>
+                        <footer class="blockquote-footer mt-2">
+                            <strong>@testimonial.AuthorName</strong>
+                            <span class="text-muted">on @testimonial.Date.ToString("dd MMM yyyy")</span>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    }
+</div>

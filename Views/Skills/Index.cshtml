@@ -1,0 +1,26 @@
+﻿@model IEnumerable<Skill>
+@{
+    ViewData["Title"] = "My Skills";
+}
+
+<h2>Skills & Technologies</h2>
+<div class="row">
+    @foreach (var skill in Model)
+    {
+        <div class="col-md-3 mb-3">
+            <div class="card text-center shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">@skill.Name</h5>
+                    <span class="badge bg-info">@skill.Category</span>
+                    <div class="mt-2">
+                        <small>Proficiency: </small>
+                        @for (int i = 1; i <= 5; i++)
+                        {
+                            <span class="fa fa-star @(i <= skill.ProficiencyLevel ? "text-warning" : "text-muted")"></span>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

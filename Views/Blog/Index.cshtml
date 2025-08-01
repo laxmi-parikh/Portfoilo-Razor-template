@@ -1,0 +1,20 @@
+﻿@model List<BlogPost>
+<div class="container mt-4">
+    <h2>📝 Blog Insights</h2>
+
+    <div class="row">
+        @foreach (var post in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card shadow-sm">
+                    <img src="@post.CoverImageUrl" class="card-img-top" alt="Cover image" />
+                    <div class="card-body">
+                        <h5 class="card-title">@post.Title</h5>
+                        <p class="card-text">@post.Summary</p>
+                        <a href="/Blog/Details/@post.Id" class="btn btn-outline-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

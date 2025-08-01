@@ -1,0 +1,19 @@
+﻿@model IEnumerable<Experience>
+@{
+    ViewData["Title"] = "Experience";
+}
+
+<h2>Professional Experience</h2>
+
+@foreach (var item in Model)
+{
+    <div class="card mb-3 shadow-sm">
+        <div class="card-body">
+            <h5 class="card-title">@item.Role at @item.Company</h5>
+            <h6 class="card-subtitle text-muted">
+                @item.StartDate.ToString("MMM yyyy") – @(item.EndDate.HasValue ? item.EndDate?.ToString("MMM yyyy") : "Present")
+            </h6>
+            <p class="card-text mt-2">@item.Summary</p>
+        </div>
+    </div>
+}

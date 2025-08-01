@@ -1,0 +1,37 @@
+﻿@model Project
+
+@{
+    ViewData["Title"] = "Project Details";
+}
+
+<h2>@Model.Title</h2>
+
+<div class="card mb-4">
+    <div class="card-body">
+        <h5 class="card-title">Tech Stack</h5>
+        <p class="card-text">@Model.TechStack</p>
+
+        <h5 class="card-title">Description</h5>
+        <p class="card-text">@Model.Description</p>
+
+        @if (Model.StartDate != null)
+        {
+            <p><strong>Started:</strong> @Model.StartDate?.ToString("MMM yyyy")</p>
+        }
+        @if (Model.EndDate != null)
+        {
+            <p><strong>Completed:</strong> @Model.EndDate?.ToString("MMM yyyy")</p>
+        }
+
+        @if (!string.IsNullOrEmpty(Model.DemoURL))
+        {
+            <a class="btn btn-outline-primary me-2" href="@Model.DemoURL" target="_blank">Live Demo</a>
+        }
+        @if (!string.IsNullOrEmpty(Model.RepoURL))
+        {
+            <a class="btn btn-outline-secondary" href="@Model.RepoURL" target="_blank">GitHub Repo</a>
+        }
+    </div>
+</div>
+
+<a asp-action="Index" class="btn btn-dark">← Back to Projects</a>

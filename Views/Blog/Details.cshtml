@@ -1,0 +1,8 @@
+﻿@model BlogPost
+<div class="container mt-4">
+    <h2>@Model.Title</h2>
+    <p><em>By @Model.Author on @Model.DatePublished.ToString("MMM dd, yyyy")</em></p>
+    <hr />
+    <div>@Html.Raw(Model.Content)</div>
+    <a href="/Blog" class="btn btn-secondary mt-4">← Back to Blog</a>
+</div>

@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+}
+
+<section class="container py-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4">Hi, I'm Laxmi 👩‍💻</h1>
+        <p class="lead">Architecting scalable solutions with ASP.NET Core, SQL Server, and modular design. Passionate about real-world impact, solo builds, and mentoring future developers.</p>
+        <a href="@Url.Action("Index", "Portfolio")" class="btn btn-primary btn-lg">View My Work</a>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <h3>💡 What I Do</h3>
+            <ul>
+                <li>Modular, database-driven apps for clinics, blogs, dashboards</li>
+                <li>Scalable architecture using EF Core + Bootstrap</li>
+                <li>Team leadership + solo development excellence</li>
+            </ul>
+        </div>
+        <div class="col-md-6">
+            <h3>🧩 Technologies</h3>
+            <ul>
+                <li>ASP.NET Core MVC, EF Core, SQL Server</li>
+                <li>Bootstrap, Vue/React (exploring), Blazor (experimental)</li>
+                <li>Security-conscious design + maintainability</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="text-center mt-5">
+        <p>Want to connect or collaborate?</p>
+        <a href="@Url.Action("Index", "Contact")" class="btn btn-outline-secondary">Contact Me</a>
+    </div>
+</section>

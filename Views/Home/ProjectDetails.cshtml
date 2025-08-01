@@ -1,0 +1,19 @@
+﻿@model ProjectDetailViewModel
+
+<div class="container mt-4">
+    <h2>@Model.Title</h2>
+    <p><strong>Completed:</strong> @Model.DateCompleted</p>
+    <img src="@Model.ScreenshotUrl" class="img-fluid mb-4" alt="Screenshot of @Model.Title" />
+
+    <p>@Model.Description</p>
+
+    <h4>Tech Stack Used:</h4>
+    <ul>
+        @foreach (var tech in Model.Technologies)
+        {
+            <li>@tech</li>
+        }
+    </ul>
+
+    <a href="@Model.GitHubUrl" class="btn btn-outline-dark mt-3" target="_blank">View on GitHub</a>
+</div>
